@@ -177,9 +177,17 @@ def ai_meeting_assistants_article():
 def privacy():
     return render_template("privacy.html")
 
+@app.route("/terms")
+def terms():
+    return render_template("terms.html") 
+    
 @app.route("/disclaimer")
 def disclaimer():
     return render_template("disclaimer.html")
+
+    @app.route("/dmca")
+def dmca():
+    return render_template("dmca.html")
 
 @app.route("/login")
 def login():
