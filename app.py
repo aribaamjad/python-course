@@ -188,7 +188,6 @@ def disclaimer():
     @app.route("/dmca")
 def dmca():
     return render_template("dmca.html")
-
 @app.route("/login")
 def login():
     return render_template("login.html")
