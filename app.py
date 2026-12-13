@@ -43,6 +43,26 @@ def sitemap():
     </url>
 
     <url>
+        <loc>https://python-course-qczt.vercel.app/prompts</loc>
+    </url>
+
+    <url>
+        <loc>https://python-course-qczt.vercel.app/word-counter</loc>
+    </url>
+
+    <url>
+        <loc>https://python-course-qczt.vercel.app/meta-tag-generator</loc>
+    </url>
+
+    <url>
+        <loc>https://python-course-qczt.vercel.app/background-remover</loc>
+    </url>
+
+    <url>
+        <loc>https://python-course-qczt.vercel.app/blog</loc>
+    </url>
+
+    <url>
         <loc>https://python-course-qczt.vercel.app/robofy-review-2026.html</loc>
     </url>
 
@@ -59,15 +79,63 @@ def sitemap():
     </url>
 
     <url>
-        <loc>https://python-course-qczt.vercel.app/prompts</loc>
-    </url>
-
-    <url>
         <loc>https://python-course-qczt.vercel.app/best-ai-automation-tools-small-businesses-2026.html</loc>
     </url>
 
     <url>
-        <loc>https://python-course-qczt.vercel.app/word-counter</loc>
+        <loc>https://python-course-qczt.vercel.app/best-ai-meeting-assistants-2026.html</loc>
+    </url>
+
+    <url>
+        <loc>https://python-course-qczt.vercel.app/blog/best-ai-writing-tools-2026</loc>
+    </url>
+
+    <url>
+        <loc>https://python-course-qczt.vercel.app/blog/best-ai-tools-for-small-businesses-2026</loc>
+    </url>
+
+    <url>
+        <loc>https://python-course-qczt.vercel.app/blog/best-ai-tools-for-freelancers-2026</loc>
+    </url>
+
+    <url>
+        <loc>https://python-course-qczt.vercel.app/blog/best-ai-tools-for-content-creators-2026</loc>
+    </url>
+
+    <url>
+        <loc>https://python-course-qczt.vercel.app/blog/best-ai-tools-for-students</loc>
+    </url>
+
+    <url>
+        <loc>https://python-course-qczt.vercel.app/blog/best-ai-tools-for-teachers-2026</loc>
+    </url>
+
+    <url>
+        <loc>https://python-course-qczt.vercel.app/blog/best-ai-tools-for-youtubers-2026</loc>
+    </url>
+
+    <url>
+        <loc>https://python-course-qczt.vercel.app/blog/best-ai-coding-assistants-2026</loc>
+    </url>
+
+    <url>
+        <loc>https://python-course-qczt.vercel.app/blog/best-ai-resume-builders-2026</loc>
+    </url>
+
+    <url>
+        <loc>https://python-course-qczt.vercel.app/blog/best-free-ai-video-generators-2026</loc>
+    </url>
+
+    <url>
+        <loc>https://python-course-qczt.vercel.app/blog/chatgpt-beginner-guide</loc>
+    </url>
+
+    <url>
+        <loc>https://python-course-qczt.vercel.app/blog/chatgpt-vs-gemini-2026</loc>
+    </url>
+
+    <url>
+        <loc>https://python-course-qczt.vercel.app/blog/claude-vs-chatgpt-2026</loc>
     </url>
 
 </urlset>"""
@@ -130,6 +198,7 @@ def contact():
 @app.route("/blog")
 def blog():
     return render_template("blog.html")
+
 @app.route("/blog/<article>")
 def blog_article(article):
     return render_template(article + ".html")
@@ -173,21 +242,26 @@ def ai_automation_small_business_article():
 def ai_meeting_assistants_article():
     return render_template("best-ai-meeting-assistants-2026.html")
 
+# ================= LEGAL PAGES =================
+
 @app.route("/privacy")
 def privacy():
     return render_template("privacy.html")
 
 @app.route("/terms")
 def terms():
-    return render_template("terms.html") 
-    
+    return render_template("terms.html")
+
 @app.route("/disclaimer")
 def disclaimer():
     return render_template("disclaimer.html")
 
-    @app.route("/dmca")
+@app.route("/dmca")
 def dmca():
     return render_template("dmca.html")
+
+# ================= LOGIN / SIGNUP =================
+
 @app.route("/login")
 def login():
     return render_template("login.html")
@@ -195,7 +269,7 @@ def login():
 @app.route("/signup")
 def signup():
     return render_template("signup.html")
-    
+
 # ================= TEST =================
 
 @app.route("/test")
